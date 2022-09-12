@@ -1,4 +1,4 @@
-# Bad Reads
+# BadReads
 
 ## User Authentication 
 * Login 
