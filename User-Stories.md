@@ -22,7 +22,7 @@
 
 * As a new user, I want to log in as a demo user for Badreads using a demo button so that I can access user features on Badreads with ease.
   * When I'm on the `/signup` page:
-    * I would like a link saying "login as demo" to redirect me to the login page
+    * I would like a link saying "login as demo" to redirect me to the login page.
   * When I'm on the `/login` page:
     * I would like to be able to click the "login as demo" button and log in as a predetermined user.
 
