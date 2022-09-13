@@ -69,6 +69,36 @@
     * I can click a “Delete” button associated with the specific Book to remove the Book from the BadReads database. 
       * So that when I realize the book has never been banned, I can easily remove it. 
 
+## Bookshelf 
+
+### Create Bookshelves
+* As a logged in User, I want to be able to create a Bookshelf, so I can organize books by my preference.
+ * When I’m on the `/books/:book_id` page:
+   * I can click a "create" link/button on the book details page to create a bookshelf (only when logged in). 
+     * Redirected to a new page form for the bookshelf name
+     * If the information is valid, a new bookshelf is created, and the user is redirected to their all bookshelves page.  
+
+### View Bookshelves 
+* As a logged in user, I want to be able to view all my Bookshelves, so I can see all my created bookshelves.
+ * When I'm on the `/bookshelves` page:
+  *  I can view all the default bookshelves ( Read, Currently Reading, Want to Read) and my created bookshelves. 
+  *  I can also click on the name of the bookshelves to be redirected to the specified bookshelves page.
+
+### Update Bookshelves
+* As a logged in user, I want to be able to update my Bookshelves, so I can edit my Bookshelf. 
+ * When I'm on the `/bookshelves` page:
+  * I can click an "edit" link/button on the specified bookshelves (only user-created bookshelves).
+    * Redirected to a new page form to update the bookshelf name.
+       * A button appears at the end of the form allowing the user to submit their information.
+       * If the information is valid, an updated bookshelf is created, and the user is redirected to their all bookshelves page.  
+
+### Delete Bookshelves 
+* As a logged in user, I want to be able to delete my bookshelves, so I can remove specific bookshelves I don't need or want anymore. 
+ * When I'm on the `/bookshelves` page:
+   * A delete link/button appears on the user’s specified bookshelves (only user-created bookshelves).
+   * When the link/button is clicked, the specific bookshelf is deleted and I am redirected to all bookshelves page. 
+
+
 ## Reviews
 
 ### Create a Review
