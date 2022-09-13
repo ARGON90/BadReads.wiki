@@ -15,7 +15,7 @@
 * As an existing user, I want to log in for Badreads using a login form so that I can access user features on Badreads.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email or username, and password into a form.
-    * I want to be logged in after successful completion of the sign-up form.
+    * I want to be logged in after successful completion of the login form.
   * When I enter invalid data I want the form to intelligently clear and error-handle.
 
 ### Demo User
