@@ -115,3 +115,12 @@
 
 * As a logged in user I would like to be able to delete my review of a banned book so that It will be gone from the list of reviews for that book.
    * When I am on the `/books/:book_id` page I would like to be able to delete my review.
+
+## Search
+
+### Get Search Results
+
+* As a user, I would like to be able to search BadReads for book titles so that I can find banned books.
+   * When I am on any page of the website, I can access the search bar at the top of the page.
+   * The result of my search will return a list of banned books associated with my search terms.
+
