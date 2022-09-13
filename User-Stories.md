@@ -45,7 +45,7 @@
     * I can view all banned books available on BadReads.
       * So that I can see what books have historically been banned. 
 
-* As a logged in or logged out user, I want to be able to view the details of a specific Book and its associated Reviews. 
+* As a logged in or logged out user, I want to be able to view the details of a specific Book. 
   * When I’m on the `/books/:id` page:
     * I can view the cover page, name, author, year published, and description of the Book, as well as the associated Reviews left by other users. 
       * So that I can get more detail to decide if I want to read the Book, or if I have read the book and want to leave a Review with my experience to share with other users.
