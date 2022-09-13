@@ -46,26 +46,26 @@
       * So that I can see what books have historically been banned. 
 
 * As a logged in or logged out user, I want to be able to view the details of a specific Book. 
-  * When I’m on the `/books/:id` page:
+  * When I’m on the `/books/:book_id` page:
     * I can view the cover page, name, author, year published, and description of the Book, as well as the associated Reviews left by other users. 
       * So that I can get more detail to decide if I want to read the Book, or if I have read the book and want to leave a Review with my experience to share with other users.
     * I can choose to add the Book to one of my Bookshelves. 
       * So that I can keep track of which Books I would like to read or have already read.
 
 * As a logged in user, I want to be able to view my Books. 
-  * When I’m on the `/users/:id/my-books` page:
+  * When I’m on the `/my-books` page:
     * I can view all the Books I have created on BadReads.
       * So that I can keep track of which Books I have created.
 
 ### Update Books
 * As a logged in user, I want to be able to edit my Books. 
-  * When I’m on the `/users/:id/my-books-page`:
+  * When I’m on the `/my-books-page`:
     * I can click an “Edit” button associated with the Book to make and save changes.
       * So that I can fix any errors in my Book details. 
 
 ### Delete Books
 * As a logged in user, I want to be able to delete my Books. 
-  * When I’m on the `/users/:id/my-books-page`:
+  * When I’m on the `/my-books-page`:
     * I can click a “Delete” button associated with the specific Book to remove the Book from the BadReads database. 
       * So that when I realize the book has never been banned, I can easily remove it. 
 
@@ -74,15 +74,15 @@
 ### Create a Review
 
 * As a logged in user I would like to be able to leave a review on a banned book so that I can let other users know my thoughts and influence the rating.
-   * When I am on the `/books/<book_id>` page I would like to be able to leave a review on a book.
+   * When I am on the `/books/:book_id` page I would like to be able to leave a review on a book.
    * I can only leave one review per book.
 
 ### Read a Review
 
 * As a user I would like to be able to see reviews on a banned book so that I can get an idea of how good a banned book is.
-   * When I am on the `/books/<book_id>` page I would like to be able see all of the reviews for that book.
+   * When I am on the `/books/:book_id` page I would like to be able see all of the reviews for that book.
 
 ### Delete a Review
 
 * As a logged in user I would like to be able to delete my review of a banned book so that It will be gone from the list of reviews for that book.
-   * When I am on the `/books/<book_id>` page I would like to be able to delete my review.
+   * When I am on the `/books/:book_id` page I would like to be able to delete my review.
