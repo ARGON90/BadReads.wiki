@@ -59,13 +59,13 @@
 
 ### Update Books
 * As a logged in user, I want to be able to edit my Books. 
-  * When I’m on the `/my-books-page`:
+  * When I’m on the `/my-books` page:
     * I can click an “Edit” button associated with the Book to make and save changes.
       * So that I can fix any errors in my Book details. 
 
 ### Delete Books
 * As a logged in user, I want to be able to delete my Books. 
-  * When I’m on the `/my-books-page`:
+  * When I’m on the `/my-books` page:
     * I can click a “Delete” button associated with the specific Book to remove the Book from the BadReads database. 
       * So that when I realize the book has never been banned, I can easily remove it. 
 
