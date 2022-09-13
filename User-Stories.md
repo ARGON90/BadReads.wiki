@@ -29,7 +29,45 @@
 ### Log Out
 
 * As a logged in user, I want to log out via a log out button in the dropdown from the user icon in the nav bar.
-  * I want to be able to do this on any page and be redirected to the homepage
+  * I want to be able to do this on any page and be redirected to the homepage.
+
+## Books
+
+### Create a Book
+* As a logged in user, I want to be able to post a new Book.
+  * When I’m on the `/new-book` page:
+    * I can fill out and submit a form with details of a new Book.
+     * So that I can share a banned book with the BadReads community. 
+
+### View Books
+* As a logged in or logged out user, I want to be able to view all Books. 
+  * When I’m on the `/books` page:
+    * I can view all banned books available on BadReads.
+      * So that I can see what books have historically been banned. 
+
+* As a logged in or logged out user, I want to be able to view the details of a specific Book and its associated Reviews. 
+  * When I’m on the `/books/:id` page:
+    * I can view the cover page, name, author, year published, and description of the Book, as well as the associated Reviews left by other users. 
+      * So that I can get more detail to decide if I want to read the Book, or if I have read the book and want to leave a Review with my experience to share with other users.
+    * I can choose to add the Book to one of my Bookshelves. 
+      * So that I can keep track of which Books I would like to read or have already read.
+
+* As a logged in user, I want to be able to view my Books. 
+  * When I’m on the `/users/:id/my-books` page:
+    * I can view all the Books I have created on BadReads.
+      * So that I can keep track of which Books I have created.
+
+### Update Books
+* As a logged in user, I want to be able to edit my Books. 
+  * When I’m on the `/users/:id/my-books-page`:
+    * I can click an “Edit” button associated with the Book to make and save changes.
+      * So that I can fix any errors in my Book details. 
+
+### Delete Books
+* As a logged in user, I want to be able to delete my Books. 
+  * When I’m on the `/users/:id/my-books-page`:
+    * I can click a “Delete” button associated with the specific Book to remove the Book from the BadReads database. 
+      * So that when I realize the book has never been banned, I can easily remove it. 
 
 ## Reviews
 
