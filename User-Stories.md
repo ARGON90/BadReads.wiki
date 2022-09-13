@@ -37,7 +37,7 @@
 * As a logged in user, I want to be able to post a new Book.
   * When I’m on the `/new-book` page:
     * I can fill out and submit a form with details of a new Book.
-     * So that I can share a banned book with the BadReads community. 
+      * So that I can share a banned book with the BadReads community. 
 
 ### View Books
 * As a logged in or logged out user, I want to be able to view all Books. 
