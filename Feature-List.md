@@ -9,6 +9,10 @@
 ## Books
 * Get All Books
 * Get One Book
+* Get User's Books
+* Create a Book
+* Edit a Book
+* Delete a Book
 
 ## Bookshelves (Full CRUD)
 * Create Custom Bookshelves
@@ -19,7 +23,6 @@
 ## Reviews (Full CRUD)
 * Create a Review
 * Get all Reviews of a Single Book
-* Edit a Review
 * Delete a Review
 
 ## Search
