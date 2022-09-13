@@ -30,3 +30,21 @@
 
 * As a logged in user, I want to log out via a log out button in the dropdown from the user icon in the nav bar.
   * I want to be able to do this on any page and be redirected to the homepage
+
+## Reviews
+
+### Create a Review
+
+* As a logged in user I would like to be able to leave a review on a banned book so that I can let other users know my thoughts and influence the rating.
+   * When I am on the "/books/<book_id>" page I would like to be able to leave a review on a book.
+   * I can only leave one review per book.
+
+### Read a Review
+
+* As a user I would like to be able to see reviews on a banned book so that I can get an idea of how good a banned book is.
+   * When I am on the "/books/<book_id>" page I would like to be able see all of the reviews for that book.
+
+### Delete a Review
+
+* As a logged in user I would like to be able to delete my review of a banned book so that It will be gone from the list of reviews for that book.
+   * When I am on the "/books/<book_id>" page I would like to be able to delete my review.
