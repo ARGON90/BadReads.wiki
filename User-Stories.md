@@ -97,6 +97,21 @@
     * A "delete" link/button appears with my specified bookshelves (only user-created bookshelves).
     * When the link/button is clicked, the specific bookshelf is deleted, and I am redirected to the all bookshelves page. 
 
+### Add Books to Bookshelves
+* * As a logged in user, I want to be able to add books to my bookshelves, so I can categorize the books I am interested in. 
+  * When I'm on the `/my-bookshelves` page or the `/books/:book_id` page:
+     * There will be an interface allowing me to add a book to a bookshelf.
+
+### Remove Books from Bookshelves
+* * As a logged in user, I want to be able to remove books to my bookshelves, so I can change book groupings. 
+  * When I'm on the `/my-bookshelves` page or the `/books/:book_id` page:
+     * There will be an interface allowing me to remove a book from a bookshelf.
+
+### Read Books from Bookshelves
+* * As a logged in user, I want to be able to see books in my bookshelves, so I can look at how I have grouped my books. 
+  * When I'm on the `/my-bookshelves` page or the `/books/:book_id` page:
+     * There will be a grid showing the books in each bookshelf.
+
 
 ## Reviews
 
