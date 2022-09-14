@@ -29,4 +29,4 @@
   * `GET /api/books/:book_id/reviews`
 * A logged in user may create and delete a Review.
   * Create: `POST /api/books/:book_id/reviews`
-  * Delete: `DELETE /api/books/:book_id/reviews`
+  * Delete: `DELETE /api/books/:book_id/reviews/:review_id`
