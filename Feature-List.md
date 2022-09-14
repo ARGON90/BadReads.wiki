@@ -19,6 +19,9 @@
 * Get All Bookshelves
 * Edit Bookshelves
 * Delete Bookshelves
+* Add Books to Bookshelves
+* Remove Books from Bookshelves
+* Read Books in Bookshelves
 
 ## Reviews
 * Create a Review
