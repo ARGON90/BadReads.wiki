@@ -6,9 +6,9 @@
 # Books
 * Get all books, user books, and book details.
   * All: `GET /books`
-  * User: `GET /my-books`
   * One: `GET /books/:book_id`
 * A logged in user may create, update, and delete a book.
+  * User: `GET /my-books`
   * Create/Update/Delete: `POST/PUT/Delete /my-books`
 
 
