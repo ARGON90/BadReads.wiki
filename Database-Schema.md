@@ -44,6 +44,16 @@
 * `user_id` references `users` table
 * `book_id` references `books` table
 
+## `books & bookshelves join table`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| book_id       | integer   | not null, foreign key |
+| bookshelf_id  | integer   | not null, foreign key |
+
+* `book_id` references `books` table
+* `bookshelf_id` references `bookshelves` table
+
 ## `reviews`
 
 | column name   | data type | details                        |
