@@ -4,12 +4,12 @@
   * Log-in: `GET/POST /login`
 
 # Books
-* Get all books, user books, and book details.
+* Get all books and book details.
   * All: `GET /books`
   * One: `GET /books/:book_id`
-* A logged in user may create, update, and delete a book.
+* A logged in user may get, create, update, and delete a book.
   * User: `GET /my-books`
-  * Create/Update/Delete: `POST/PUT/Delete /my-books`
+  * Create/Update/Delete: `POST/PUT/DELETE /my-books`
 
 
 # Bookshelves
