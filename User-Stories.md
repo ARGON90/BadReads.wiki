@@ -80,20 +80,20 @@
 
 ### View Bookshelves 
 * As a logged in user, I want to be able to view all my Bookshelves, so I can see all my bookshelves.
-  * When I'm on the `/bookshelves` page:
+  * When I'm on the `/my-bookshelves` page:
     * I can view all the default bookshelves ( Read, Currently Reading, Want to Read) and my created bookshelves. 
     * I can also click on the name of the bookshelves to be redirected to the specified bookshelves page.
 
 ### Update Bookshelves
 * As a logged in user, I want to be able to update my Bookshelves, so I can edit my Bookshelf. 
-  * When I'm on the `/bookshelves` page:
+  * When I'm on the `/my-bookshelves` page:
    * I can click an "edit" link/button on the specified bookshelves (only user-created bookshelves).
      * Redirected to a new page form to update the bookshelf name.
         * If the information is valid, an updated bookshelf is created, and I will be redirected to the all bookshelves page.  
 
 ### Delete Bookshelves 
 * As a logged in user, I want to be able to delete my bookshelves, so I can remove specific bookshelves I don't need or want anymore. 
-  * When I'm on the `/bookshelves` page:
+  * When I'm on the `/my-bookshelves` page:
     * A "delete" link/button appears with my specified bookshelves (only user-created bookshelves).
     * When the link/button is clicked, the specific bookshelf is deleted, and I am redirected to the all bookshelves page. 
 
