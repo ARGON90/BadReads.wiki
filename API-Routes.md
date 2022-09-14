@@ -18,15 +18,15 @@
 
 # Bookshelves
 * Get user bookshelves.
-  * `GET /api/my-bookshelves`
+  * `GET /api/bookshelves`
 * A logged in user may create, update, and delete a custom bookshelf.
-  * Create: `POST /api/my-bookshelves`
-  * Update: `PUT /api/my-bookshelves`
-  * Delete: `DELETE /api/my-bookshelves`
+  * Create: `POST /api/bookshelves`
+  * Update: `PUT /api/bookshelves/:bookshelves_id`
+  * Delete: `DELETE /api/bookshelves/:bookshelves_id`
 
 # Reviews
 * Get all reviews that belong to a specific book.
-  * `GET /api/reviews/books/:book_id`
+  * `GET /api/books/:book_id/reviews`
 * A logged in user may create and delete a Review.
-  * Create: `POST /api/reviews/books/:book_id`
-  * Delete: `DELETE /api/reviews/books/:book_id`
+  * Create: `POST /api/books/:book_id/reviews`
+  * Delete: `DELETE /api/books/:book_id/reviews`
