@@ -12,9 +12,9 @@
   * User: `GET /api/my-books`
   * One: `GET /api/books/:book_id`
 * A logged in user may create, update, and delete a book.
-  * Create: `POST /api/new-book`
-  * Update: `PUT /api/my-books`
-  * Delete: `DELETE /api/my-books`
+  * Create: `POST /api/books`
+  * Update: `PUT /api/books/:book_id`
+  * Delete: `DELETE /api/books/:book_id`
 
 # Bookshelves
 * Get user bookshelves.
