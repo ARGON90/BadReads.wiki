@@ -1,3 +1,5 @@
+![badreads_schema](https://media.discordapp.net/attachments/1019015798020378644/1019385837076623420/unknown.png)
+
 ## `users`
 
 | column name | data type | details                   |
