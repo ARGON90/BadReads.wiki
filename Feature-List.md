@@ -6,7 +6,7 @@
 * Create New User
 * Demo User
 
-## Books
+## Books (Full CRUD)
 * Get All Books
 * Get One Book
 * Get User's Books
@@ -20,7 +20,7 @@
 * Edit Bookshelves
 * Delete Bookshelves
 
-## Reviews (Full CRUD)
+## Reviews
 * Create a Review
 * Get all Reviews of a Single Book
 * Delete a Review
