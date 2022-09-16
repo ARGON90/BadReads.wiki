@@ -62,6 +62,8 @@
 | book_id       | integer   | not null, foreign key          |
 | review        | string    | not null                       |
 | stars         | integer   | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 * `user_id` references `users` table
 * `book_id` references `books` table
