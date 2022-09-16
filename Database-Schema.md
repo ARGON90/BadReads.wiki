@@ -1,4 +1,4 @@
-![badreads_schema_v2](https://media.discordapp.net/attachments/1019015798020378644/1019746015420629032/unknown.png?width=964&height=558)
+![badreads_schema_v3](https://cdn.discordapp.com/attachments/1019015798020378644/1020435920773722112/unknown.png)
 
 ## `users`
 
