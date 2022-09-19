@@ -15,6 +15,8 @@
 # User Bookshelf Page
 ![image](https://user-images.githubusercontent.com/54010874/190266098-099842f3-5bd7-41f2-883d-c7ef8ae3aa7a.png)
 
-# Create/Edit Review Modal
+# Edit Review Modal
 ![image](https://user-images.githubusercontent.com/54010874/190266487-689bff0f-4427-4ace-b691-e32739669f3a.png)
 
+# Create Review Page
+![image](https://user-images.githubusercontent.com/54010874/191116892-dccdabc1-f4b8-4beb-a032-692e5b2ab02b.png)
