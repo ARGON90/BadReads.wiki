@@ -23,4 +23,4 @@
 * Get all reviews that belong to a specific book.
   * `GET /books/:book_id`
 * A logged in user may create and delete a Review.
-  * Create/Delete: `POST/DELETE /books/:book_id`
+  * Create/Delete/Update: `POST/DELETE/PUT /books/:book_id`
