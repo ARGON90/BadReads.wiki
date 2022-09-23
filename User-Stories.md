@@ -128,12 +128,12 @@
 
 ### Delete a Review
 
-* As a logged in user I would like to be able to delete my review of a banned book so that It will be gone from the list of reviews for that book.
+* As a logged in user I would like to be able to delete my review of a banned book so that it will be gone from the list of reviews for that book.
    * When I am on the `/books/:book_id` page I would like to be able to delete my review.
 
-### Delete a Review
+### Edit a Review
 
-* As a logged in user I would like to be able to edit my review of a banned book so that It will be update to a new review.
+* As a logged in user I would like to be able to edit my review of a banned book so that it will be updated to a new review.
    * When I am on the `/books/:book_id` page I would like to be able to edit my review.
 
 ## Search
