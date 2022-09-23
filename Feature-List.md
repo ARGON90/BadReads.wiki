@@ -23,13 +23,14 @@
 * Remove Books from Bookshelves
 * Read Books in Bookshelves
 
-## Reviews
+## Reviews (Full CRUD)
 * Create a Review
 * Get all Reviews of a Single Book
 * Delete a Review
+* Edit a Review
 
 ## Search
-* Search for Books Titles
+* Search for Books Titles and Authors
 
 
 
